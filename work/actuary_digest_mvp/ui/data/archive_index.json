@@ -1,13 +1,13 @@
 {
   "archives": [
     {
-      "date": "2026-11-27",
-      "title": "2026-11-27",
+      "date": "2026-11-28",
+      "title": "2026-11-28",
       "mode": "rss",
-      "theme": "周五：IFRS 17、财报与资本管理",
-      "json": "./data/archive/2026-11-27.json",
-      "html": "./reports/2026-11-27.html",
-      "markdown": "./reports/2026-11-27.md"
+      "theme": "周六：保险科技与跨行业联动",
+      "json": "./data/archive/2026-11-28.json",
+      "html": "./reports/2026-11-28.html",
+      "markdown": "./reports/2026-11-28.md"
     }
   ]
 }

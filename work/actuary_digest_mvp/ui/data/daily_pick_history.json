@@ -1,6 +1,45 @@
 {
   "editions": [
     {
+      "date": "2026-11-28",
+      "ids_by_language": {
+        "en": [
+          "https://www.businessinsurance.com/the-bi-top-10-for-the-week-of-nov-23-2026/",
+          "https://www.artemis.bm/news/ils-funds-upward-trajectory-continues-in-2026-average-october-return-hits-1-07-ils-advisers/?utm_source=rss&utm_medium=rss&utm_campaign=ils-funds-upward-trajectory-continues-in-2026-average-october-return-hits-1-07-ils-advisers",
+          "https://www.artemis.bm/news/cat-bonds-hold-rate-advantage-as-principal-loss-remains-primary-risk-for-investors-king-ridge/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bonds-hold-rate-advantage-as-principal-loss-remains-primary-risk-for-investors-king-ridge",
+          "https://www.insurancethoughtleadership.com/agent-broker/why-new-producers-stall-they-start"
+        ],
+        "zh": [
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1278255&itemId=915&generaltype=0",
+          "https://news.google.com/rss/articles/CBMidkFVX3lxTE13RlBDNUsxUkdrRFJCZ2R3cGtCRE0wTHJMVG9NTVdEWW83RHU0ODcyUDNxdUhCQ2NQTlFoWWxRaHAtNzZ0Zl9tQ2J1MEN2MDRvY05oc2VyN2w3c1I2UmtucnlFMUtMUU01YTR0ZVpWaFNrbUE5Y0E?oc=5",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1279786&itemId=915&generaltype=0",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1278246&itemId=915&generaltype=0"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/smart-2026-programme/",
+          "https://www.franceassureurs.fr/actualites/collection-fiches-prevention-collectivites-territoriales/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "thebitop10fortheweekofnov232026",
+          "ilsfundsupwardtrajectorycontinuesin2026averageoctoberreturnhits107ilsadvisers",
+          "catbondsholdrateadvantageasprincipallossremainsprimaryriskforinvestorskingridge",
+          "whynewproducersstallbeforetheystart"
+        ],
+        "zh": [
+          "国家金融监督管理总局就保险公司董事监事和高级管理人员任职资格管理办法征求意见稿公开征求意见",
+          "腾讯微保防癌险结节可投版获评2026金融金鼎奖年度竞争力保险科技产品新浪新闻手机新浪网",
+          "2026年三季度银行业保险业主要监管指标数据情况",
+          "金融监管总局交通运输部等七部委联合印发关于加快航运保险高质量发展的指导意见"
+        ],
+        "fr": [
+          "smart2026dansunmondequichangeleschoixdaujourdhuifaçonnerontleséquilibresdedemain",
+          "lapréventionpourlescollectivitésterritorialesunecollectiondefichesàdécouvrir"
+        ]
+      }
+    },
+    {
       "date": "2026-11-27",
       "ids_by_language": {
         "en": [
