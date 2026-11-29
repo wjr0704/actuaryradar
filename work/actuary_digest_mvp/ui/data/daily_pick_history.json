@@ -1,6 +1,39 @@
 {
   "editions": [
     {
+      "date": "2026-11-29",
+      "ids_by_language": {
+        "en": [
+          "https://www.commercialriskonline.com/do-insurer-must-pay-legal-bills-pending-mediation/",
+          "https://www.businessinsurance.com/marine-insurers-retreat-from-black-sea-risks/",
+          "https://www.businessinsurance.com/property-cat-rate-declines-show-no-signs-of-slowing/",
+          "https://www.businessinsurance.com/vienna-insurance-enjoys-15-profit-growth/"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ybEVtSVU0NldwRXZqdTJha1FNdkZLWld0UEE1VlRtRk90SHpEQ2o5dldXbklybVBSOWpIdEc0ZFFxNGpkUWpaNWlmTWdPQzltZHZZSThBUGE1bFVZOGc?oc=5",
+          "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKb3Q3UlN5Y3JPTWlRTGtBaHQ0enA3eFFaS0FGOHlsRE8yNndIWkVPdjVSbXlOUWozeGZncl9Fa1J4N1oxZWVDeUduTk1kWkxORHY0S185ZWMzaE9wZ2g4MEhtczRIZV91TWE2NC0yQzEwSDF0VkpHVA?oc=5",
+          "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RVVUtRFBzZTg2YmNDSmpFY3R6THdXenltQTZ4bkhaZW9GYTNXOVpQNEdBWlhMcUh2TFppZUJXRV9kMUN1MHQ3bnVWR0pRMXJHbFgzMU9Na3AtNlpRd1pIRl9vOUJYdw?oc=5",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEdFdGcXJLQlBsTTdVNC1OWFQ0VTE5SU9HNDVla2pFRnFveDdEUl9DdWJVeFpuRl9KZ21SejNIMWJyaVNVNFlMYnVqOFhPNVAxOVFnazQyYW9tNGQ2bkltVTlNanBfLTJwRjRlZnNhWXVkRk9jTU53aHZrcUs2c3c?oc=5"
+        ],
+        "fr": []
+      },
+      "title_keys_by_language": {
+        "en": [
+          "doinsurermustpaylegalbillspendingmediation",
+          "marineinsurersretreatfromblacksearisks",
+          "propertycatratedeclinesshownosignsofslowing",
+          "viennainsuranceenjoys15profitgrowth"
+        ],
+        "zh": [
+          "新能源车保费偷偷涨价保险公司却还赔掉底裤汽车之家",
+          "监管再出手严打保险销售乱象新浪新闻",
+          "服务实体经济守护百姓民生寿险头雁在湖南写下怎样一份发展答卷红网",
+          "田埂上的秋粮理赔中华财险河南分公司理赔服务纪实新华网"
+        ],
+        "fr": []
+      }
+    },
+    {
       "date": "2026-11-28",
       "ids_by_language": {
         "en": [
