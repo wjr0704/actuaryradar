@@ -1,6 +1,49 @@
 {
   "editions": [
     {
+      "date": "2026-11-30",
+      "ids_by_language": {
+        "en": [
+          "https://www.artemis.bm/news/argentas-syndicate-1962-lets-investors-access-hannover-res-k-cession-via-lloyds/?utm_source=rss&utm_medium=rss&utm_campaign=argentas-syndicate-1962-lets-investors-access-hannover-res-k-cession-via-lloyds",
+          "https://www.claimsjournal.com/news/national/2026/11/30/341551.htm",
+          "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMWVhV0dZVnFqSG90ZTFfY190WXM0T015cGw3bmV0VWtISkkzY1ZQMHVTN2NiX182WkpQb1E3dm1yNDlqV2QwWkk0VllTd3AydFhXSnpVSjdwWUlUMnJkb2p2T1EyZmtuLW5SQTlZbS1ZTTZ0S3dJT0tncW1uQndUNzFwR3RYZElrR05nYWdUc29BNnpTWGhxZTc2VzVZeDlmZTY5eWlfVkFEbWFfZ2hRY2ZLbHBFWWhtbW1IdlZR?oc=5",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2swZE05Qk5FdVRFMVQzY3g2dUNyc2dTZi1udXlzemI3ZWQzaDBiejRfMlhfVmdYNGdWSmZxX3YtMjU1ZkotcEliWEgzWGxfMG9XcWNyV18xMkRJUU5JRG5wak5rd2MzcWxDVm1WMWplcXpSdjd1ckJyZ2pIYlNhRnlLSW4yenpra3Y2OUlMMUZCUnhLUlVvTnBaQzM0NklkcUdJR3o1SmtYeFRxOHBPNzd0YVNzby0z?oc=5"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsU0hsSkNWS2Q5T3hTN0NCUXhmaW9tN21MQmNsY1V3REFpc2tSdWpiOFNrU3RFTXdqeGc3RTVDNlo2MTFiME5CZUhKdnJZZklKbWZ4ZTVVRUEwdW5rblZUV29lNUcwdw?oc=5",
+          "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JRVRxNlh6M3ZjWWNpUVNlYjJoTTlMbkpFamZjSEpLUm5MN3VqQVJudkFyYlBLT2o0NjQxbDNBWTNqdkNpbFJYSVhzOGN3Z2FSLUd3RnJZN3ZiaWdTREppeXFoMDBvbEotM0E?oc=5",
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oVW1rRy1ibGV6bkxRcmlpZVdEMTVHR2NOMzk1bE5yVm1mOVZHQk1uQmhUOXlkc0JNYklIWXY3VEgyTUJxOHJhY1RzTTdrQVhua3JJSWNvbGlKakQ1Ujl5cTVn?oc=5",
+          "https://news.google.com/rss/articles/CBMieEFVX3lxTE92QXlfRGtIODZaVjFiYjVZT0xhUTk1UElXNGdBM2p5M212QjNlVlhTUGNDaXMtTkF0Qy1vcXA1NjJNQl81a3QxODJDdDlmbkY2U2VweTZiY3lLQlJhN3pfMFVDYU50bW1QOHYwVlp3WTdWNFoybm4wcg?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/journee-nationale-resilience2026-france-assureurs-mobilisee-face-inondations/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/communique-presse-assurance-vie-chiffres-octobre2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/assurance-vie-cotisations-septembre2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/le-conseil-constitutionnel-abroge-la-mesure-de-gel-des-tarifs-des-complementaires-sante-en-2026/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "argentassyndicate1962letsinvestorsaccesshannoverreskcessionvialloyds",
+          "wouldberadioshackreviverssettlesecfraudsuitallegations",
+          "globalpcreinsurersheadintoh226withstrongcapitalbutsofterpricingmorningstardbrsreinsurancenews",
+          "jpmorganflagsreinsuranceamongthemostchallengingmarketsin2027europeanoutlookreinsurancenews"
+        ],
+        "zh": [
+          "太平洋财险泰安中支被罚40万涉虚构中介业务套取费用等东方财富",
+          "ai赋能场景风控数据激活保险新动能人民网福建频道",
+          "保险行业点评保费收入增速继续提升寿险单月变现亮眼行业研究研报证券之星",
+          "崔某某禁止进入保险业12年保险监管处罚周报新浪财经"
+        ],
+        "fr": [
+          "jnr2026franceassureursmobiliséefaceauxinondations",
+          "avec168milliardsdeurosenoctobre2026lescotisationsdassurancevieenregistrentleurdeuxièmeplushautniveaujamaisatteintpourunmoisdoctobre",
+          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
+          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
+        ]
+      }
+    },
+    {
       "date": "2026-11-29",
       "ids_by_language": {
         "en": [
