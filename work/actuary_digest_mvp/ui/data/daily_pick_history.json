@@ -1,6 +1,49 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/midwest/2026/12/01/894136.htm",
+          "https://www.insurancethoughtleadership.com/ai-machine-learning/itl-focus-december",
+          "https://www.artemis.bm/news/swiss-re-enters-its-largest-longevity-transaction-to-date-with-e6bn-a-s-r-deal/?utm_source=rss&utm_medium=rss&utm_campaign=swiss-re-enters-its-largest-longevity-transaction-to-date-with-e6bn-a-s-r-deal",
+          "https://www.artemis.bm/news/demex-adds-industry-veterans-schauble-churney-to-advisory-board/?utm_source=rss&utm_medium=rss&utm_campaign=demex-adds-industry-veterans-schauble-churney-to-advisory-board"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MMzFHV1ZIYUYxMXI3STZRcGExSXJrZVFRLUlSMUQ5ei00UmhFMEdpd0ZmMTViaThjWXByX0JMWnBpWklNSzFheUdjckdPZVlBdDY0ZU5rWUdEbkhZRTZv?oc=5",
+          "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9Icl9ubExIRjhfYXVOMU10UFhfOS1yRkxZMlJ3djF0dWw1RWRVNXQ4WTIyZ1U1R2pDN1VfbEhucw?oc=5",
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0OGFYRWx2d01YSWtyX2FnYmZ0VEVMa2JVVWZpOG0tejYwRXNVSndXZFFRZGdScTFkUmFjRkJDSXNQck1GTWhYc1VESG5iWENIeUVtajQza2FQaEUybVI4YXItSmN3eGdXQUlTRlhDbV95dkhDbDNLYVZIVW8?oc=5",
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDh6M2gySG1PYWFURHBBMVJEaGxZcHgyQ0VJRWdoY0RGQnd4aHNIQ3kxcU5NQXliLUJpS2JNRDlvMkNiY19uajlXekprV3NFZFlPYV9fMF9Sa2ZTOUNNTXJtWEhubUdod3lFMFZoZmhHUGxwdnBhMlpaakJhc2ZLRVluR2RaamVxaGVlSlo0Zw?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/cout-violences-urbaines-octobre-2026-200millions/",
+          "https://www.franceassureurs.fr/actualites/formation-professionnelle-innovations-pedagogiques-demoday/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/violences-urbaines-assureurs-se-mobilisent-pour-accompagner-assures-accelerer-indemnisation/",
+          "https://www.franceassureurs.fr/nos-chiffres-cles/emploi-dans-lassurance/lemploi-dans-lassurance-en-2025-publication-des-donnees-cles/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "peoplemovesrelationaddsmascaliaspracticeleaderriskconsultinglosscontrol",
+          "itlfocusdecember",
+          "swissreentersitslargestlongevitytransactiontodatewith6bnasrdeal",
+          "demexaddsindustryveteransschaublechurneytoadvisoryboard"
+        ],
+        "zh": [
+          "新能源车险续保破万是真是假2026年保费分化加剧3类人续保策略大不同faq新浪网",
+          "中国财险02328股票股价股价行情讨论资讯财报数据报告雪球",
+          "宁夏监管保险能源企业三方探索党建金融安全联建新范式中国日报网",
+          "监管点名8类保险销售套路这份避坑清单请收好21财经"
+        ],
+        "fr": [
+          "lecoûtdesviolencesurbainesdes17et18octobre2026pourraitatteindreplusde200millionsdeuros",
+          "formationprofessionnellefranceassureursmetàlhonneurlesinnovationspédagogiqueslorsdundemoday",
+          "violencesurbaineslesassureurssemobilisentpouraccompagnerleursassurésetaccélérerlindemnisation",
+          "lemploidanslassuranceen2025publicationdesdonnéesclés"
+        ]
+      }
+    },
+    {
       "date": "2026-11-30",
       "ids_by_language": {
         "en": [
