@@ -1,6 +1,45 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "ids_by_language": {
+        "en": [
+          "https://www.businessinsurance.com/hackers-get-a-taste-of-their-own-malware/",
+          "https://www.insurancejournal.com/news/national/2026/12/03/894343.htm",
+          "https://www.artemis.bm/news/scor-sees-opportunities-to-grow-in-property-cat-assisted-by-retro-optimisation/?utm_source=rss&utm_medium=rss&utm_campaign=scor-sees-opportunities-to-grow-in-property-cat-assisted-by-retro-optimisation",
+          "https://www.businessinsurance.com/ford-recalls-800000-bronco-sport-escape-suvs-after-deaths-linked-to-exhaust-part-leaks/"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHowSFpsd1R3MTUzcXZtZWlCaWVNTDBvRmpuUk44WmV2aTVRNk00WHJBQUVFVnp3UXF3YnpRcUFvTjBJUnNqdmFqRkF6V2lHWE9JS05BVFBaLV9USUFvVVRTNnJiYWdGYjRLZXZxUHdxVi1jcHRUNmpvTENJZmwzT3FCbTFrRWtrWWxpenREbXlRc2dPV2d0dFFpVU1EeWdYNTFlcTJGeHJZLXlB?oc=5",
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWJaQk5qbWw4V1l3dkNZdllsREhFNnRZRmZoVnJ4bkFCV1dOMXVILXU2SG9pX3NRVWF4VUIwODhhMGpnU1Vub0IwMmpHOFhtZkIwMllHbzVRVGNTSDIzOFRLdFB4TGRoc0RzbDJma3Fqd2sxMGtMOGVTeG5aTnhSWFVMUVVEem5Z?oc=5",
+          "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ubzVIZ09NdHAteGhVTFV0S0ZFTjlEWllKUFc2cC1vU3FrZzNicVB6emJJYk54QnVvWk0xblZNVlJLZXVCa2RTaU9IYWk5TVRGMnZDU1hFRkhRaFFwLXlyT1dUN3I?oc=5",
+          "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14ZEhSa2g4dmRzQU5zSzQ1RUxES2VZUThCc1ktZ3FrUXM3aFZBYVRleXl0cmtqRWJqbEZPX2tMQVV3cWJrSXljLThxMEU2RUN3cWptbUZFVUc?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/smart-2026-programme/",
+          "https://www.franceassureurs.fr/actualites/collection-fiches-prevention-collectivites-territoriales/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "hackersgetatasteoftheirownmalware",
+          "jdpowerdigitalclaimsprocessisdrivingsatisfactionbutnotfortotallosses",
+          "scorseesopportunitiestogrowinpropertycatassistedbyretrooptimisation",
+          "fordrecalls800000broncosportescapesuvsafterdeathslinkedtoexhaustpartleaks"
+        ],
+        "zh": [
+          "第二届商业健康险三医协同发展大会即将开幕新浪财经",
+          "持续盈利ai落地水滴公司q3走出保险科技长期路线sohu",
+          "报告发布2026年城市定制型商业医疗保险惠民保知识图谱聚焦创新药目录衔接探索普惠保障可持续发展路径复旦发展研究院",
+          "海港人寿发布健康与财富双方案健康险做实保障底线长期寿险锁定确定利益行业动态投资界"
+        ],
+        "fr": [
+          "smart2026dansunmondequichangeleschoixdaujourdhuifaçonnerontleséquilibresdedemain",
+          "lapréventionpourlescollectivitésterritorialesunecollectiondefichesàdécouvrir"
+        ]
+      }
+    },
+    {
       "date": "2026-12-02",
       "ids_by_language": {
         "en": [
