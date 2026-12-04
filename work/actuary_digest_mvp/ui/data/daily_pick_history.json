@@ -1,6 +1,43 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/international/2026/12/04/894652.htm",
+          "https://www.businessinsurance.com/as-pressures-mount-european-insurers-to-remain-resilient/",
+          "https://www.artemis.bm/news/liberty-mutual-raises-target-to-350m-reinsurance-from-twelfth-mystic-re-cat-bond/?utm_source=rss&utm_medium=rss&utm_campaign=liberty-mutual-raises-target-to-350m-reinsurance-from-twelfth-mystic-re-cat-bond",
+          "https://www.businessinsurance.com/nationwide-to-enter-lloyds-with-specialty-insurer-acquisition/"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YbDRYZTBNLWdfQTVLWnR3dTRXUV93Y3MzUnljX3MyLVhmMV92Mkh1UXFTVnhRWDFvUEhrMHUyelU4Q0tTNzNWVTZCaFNhN3lScUs2cVk0Qngzam1xdjZXWE9DMVE4bFc5WWpQaHhTeHJrcGJHcmtIeUJvWDE?oc=5",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2JJUmJDaXB4SWwwTU1sR25nVXB5WG9Nek1udkVNLXk3Q01faE9IdWxhaUd2cV9USURudklYaU9BNEQ1S3VxRU1ESVRrSmw4U2s3WmVpc3FoU3hTamVxenduSDMtby1xUGFDdXFOZmt3RnJIS1Y3U2I1RWhQQlBsc05iUHI5SW9jdlE?oc=5",
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxNUZldjRWOVRTcWpteUFyYXBGdVpXR3BLOVNHNWdsb3JCN2tQNS1vUjVob2N3UmNueDhkTFR5aDNUZW5hYnh0NHBybjNLT09ZakFuUjh4ZDdmalRLN3VqRlhB?oc=5",
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnT1FfUkFUaW5wRkw5SHc5ZkJQbDBFU05DeHlOaHphaGU1TnpaN1FXU0M2ejI5dlVFd1EtcDF2bGFoNU5QUlA1TGJoSGJNQmxlZ1plRzRVLWpqX2ItMFhlM213?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/choisir-notre-avenir-france-assureurs-lance-sa-plateforme-presidentielle-a-loccasion-de-s-m-a-r-t-2026/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "marketscoverageshowdenofferscriticalinfrastructurecoverforwarexclusiongaps",
+          "aspressuresmounteuropeaninsurerstoremainresilient",
+          "libertymutualraisestargetto350mreinsurancefromtwelfthmysticrecatbond",
+          "nationwidetoenterlloydswithspecialtyinsureracquisition"
+        ],
+        "zh": [
+          "金融为民办实事保险服务暖岭南太平洋健康险广东分公司2026年惠民服务工作纪实中国日报网",
+          "车车科技首秀服贸会以保险科技陪跑中国车企出海广州日报新花城",
+          "保险行业行业动态报告偿付能力整体充足人身险相对承压行业研究研报证券之星",
+          "平安健康险虞勇波以体系化路径推动ai深度融入健康险全链路中国经营网"
+        ],
+        "fr": [
+          "choisirnotreavenirfranceassureurslancesaplateformeprésidentielleàloccasiondesmart2026"
+        ]
+      }
+    },
+    {
       "date": "2026-12-03",
       "ids_by_language": {
         "en": [
