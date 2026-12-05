@@ -1,6 +1,49 @@
 {
   "editions": [
     {
+      "date": "2026-12-05",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/midwest/2026/12/04/894683.htm",
+          "https://www.claimsjournal.com/news/national/2026/12/04/341662.htm",
+          "https://www.artemis.bm/news/scor-sees-no-threat-from-ai-fuelled-alternative-capital-plans-to-retain-more-profitable-risk-ceo/?utm_source=rss&utm_medium=rss&utm_campaign=scor-sees-no-threat-from-ai-fuelled-alternative-capital-plans-to-retain-more-profitable-risk-ceo",
+          "https://www.insurancethoughtleadership.com/frontier-firm-new-ai-centric-core-insurance-and-pension-administration"
+        ],
+        "zh": [
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1278255&itemId=915&generaltype=0",
+          "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9McF9lRzNJajdVUnJjV3JrazBHR2Z3MXdtVElsaDJXTUR4Z0dwM3BSb29vMWJsUm9sMWk4cTJSWQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5abzFqQ19YQ3VGSTFVUGJDa0xnamU5OFJQbC1xd2ZsTU1DRDd5bXVvVExUSXUyTVdST0Nua0wxZ0hPYm1xUkJWdjBueFVNV3lNVzdqZEU4SGVmeGt4U3I3VHdVTUlvZlI2?oc=5",
+          "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tY2NKYmFYNXNXVXVzbHJONFVGQjNBQUhlLWNlRlFKeUQwa2F2V3BVU0RmejZuLWVkNkZodklNTDQ0VzRwQ3loTUxMczVDb0FC?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/journee-nationale-resilience2026-france-assureurs-mobilisee-face-inondations/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/communique-presse-assurance-vie-chiffres-octobre2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/assurance-vie-cotisations-septembre2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/le-conseil-constitutionnel-abroge-la-mesure-de-gel-des-tarifs-des-complementaires-sante-en-2026/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "wisconsininsurancecommissionerhoudeksteppingdown",
+          "mercedesbenzuawbackrevisedlegislationtobanchinesevehiclesinus",
+          "scorseesnothreatfromaifuelledalternativecapitalplanstoretainmoreprofitableriskceo",
+          "frontierfirmthenewaicentriccoreforinsuranceandpensionadministration"
+        ],
+        "zh": [
+          "国家金融监督管理总局就保险公司董事监事和高级管理人员任职资格管理办法征求意见稿公开征求意见",
+          "新华保险01336股票股价股价行情讨论资讯财报数据报告雪球",
+          "中国平安阳江行保险科技赋能海洋牧场落地非遗守艺保中国新闻网",
+          "平安健康险入选产业数智化转型标杆案例推动ai深度融入业务全场景凤凰网财经"
+        ],
+        "fr": [
+          "jnr2026franceassureursmobiliséefaceauxinondations",
+          "avec168milliardsdeurosenoctobre2026lescotisationsdassurancevieenregistrentleurdeuxièmeplushautniveaujamaisatteintpourunmoisdoctobre",
+          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
+          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
+        ]
+      }
+    },
+    {
       "date": "2026-12-04",
       "ids_by_language": {
         "en": [
