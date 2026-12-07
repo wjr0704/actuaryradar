@@ -1,6 +1,47 @@
 {
   "editions": [
     {
+      "date": "2026-12-07",
+      "ids_by_language": {
+        "en": [
+          "https://www.artemis.bm/news/normanmax-hires-england-as-active-underwriter-for-parametric-syndicate-3939/?utm_source=rss&utm_medium=rss&utm_campaign=normanmax-hires-england-as-active-underwriter-for-parametric-syndicate-3939",
+          "https://www.insurancejournal.com/news/national/2026/12/07/894835.htm",
+          "https://www.businessinsurance.com/munich-re-bringing-services-online-after-cyberattack/",
+          "https://www.insurancejournal.com/news/southeast/2026/12/07/894830.htm"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kQ3c3SUlDRmx0VjRGLVdfRENrbk9qenljRmhBWTR2NE4wSVFrMEt5OWFMdHEtdlF4SVUtaV9xWWxFS280WUFrb3FrQXI0SWlBSXlYeUVpSTZNQnlJQU0tS09uMzhsX1hNU21abXRoSzc3bng4UW9DeDdB?oc=5",
+          "https://news.google.com/rss/articles/CBMibkFVX3lxTE56aVQ0dXh1eS1aYWFaS0IyUEhBT09YLTBsMGRKcjJXV1UweVg0RlhRa2RCejNyU2RkRm05Um5scUtzUzdsWFVmXzNQek1yOEhua0lxZk1rcWRnWHFrUS1oZHJhT1FJMXRiRWpDRG9B?oc=5",
+          "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vQkttZWlBdDBXZTROME05WE9RN0FBU3hCWThSeTJTYnFVRjRzYktpQ1hZSnJGbWt4R0pqbFpxODZBN2xWeTF2QmlNZ3VGUjc0d1ExalFha0NJa3E3VVRaZA?oc=5",
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRQWFndWoxX0djcHRrOS1QMnNmM2xmT0FxNTdJRWZWOTVqUDNTRDZheXFpYlhFeVhvTTZUT0w4VFJjemFjNE9xeFg1eGdMdXNwbVQ5MndKRlBVaFF2UE05LVV3?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/objectif-epargne-nouveau-jeu-pedagogique-banque-de-france/",
+          "https://www.franceassureurs.fr/actualites/smart-2026-programme/",
+          "https://www.franceassureurs.fr/actualites/collection-fiches-prevention-collectivites-territoriales/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "normanmaxhiresenglandasactiveunderwriterforparametricsyndicate3939",
+          "factboxuscompaniesreportingcyberincidentsthisyear",
+          "munichrebringingservicesonlineaftercyberattack",
+          "tennesseesnuancedlawondeliverydriversandinsurancetakeseffectjan1"
+        ],
+        "zh": [
+          "中国人寿寿险云南省分公司客户服务活动走进楚雄新华网",
+          "报告发布2026年城市定制型商业医疗保险惠民保知识图谱聚焦创新药目录衔接探索普惠保障可持续发展路径复旦发展研究院",
+          "人保寿险副总裁巴音出任人保健康党委书记thepapercn",
+          "保险行业行业点评保费收入增速继续提升寿险单月表现亮眼行业研究研报证券之星"
+        ],
+        "fr": [
+          "objectifépargnelenouveaujeudelabanquedefrancepourmieuxcomprendrelépargneetlinvestissement",
+          "smart2026dansunmondequichangeleschoixdaujourdhuifaçonnerontleséquilibresdedemain",
+          "lapréventionpourlescollectivitésterritorialesunecollectiondefichesàdécouvrir"
+        ]
+      }
+    },
+    {
       "date": "2026-12-06",
       "ids_by_language": {
         "en": [
