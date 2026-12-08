@@ -1,6 +1,43 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/national/2026/12/08/894981.htm",
+          "https://www.insurancethoughtleadership.com/six-things-commentary/year-predict-prevent",
+          "https://www.artemis.bm/news/florida-citizens-budgeting-for-58-lower-reinsurance-spend-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=florida-citizens-budgeting-for-58-lower-reinsurance-spend-in-2027",
+          "https://www.claimsjournal.com/news/national/2026/12/08/341697.htm"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VODNqVzFlQmszeGdzR2Z3a2Y4SWl1MXFWRlRDaVVpOElsTnNaSU96WUZPX0ZQUWpOZVhTbVVieGtlVVNUTnZNN2R4TWFxXzNkY25wZTEybEtoSVk?oc=5",
+          "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qUUhiM2djTjFhXzI1X2NMLVFXX05RQW4tVGdlZ0F3T1BYaXMtWkZ3QV9vSHdnWExlRTYweUk2NmUtWnNZNVpMQW1ZWE95amlSS1VPNzFic0I4QQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tYTdHU2JWVDZmaTlXSlRlU1BqZTM1dllhWjlJandRamYyU3R6ZFFQTXRGNkRVcnZscGVmclB6VnVzQmhOb0stU01sLXdFQkl4ZFAyNDJlb0o1Wk15dXBvXw?oc=5",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2JJUmJDaXB4SWwwTU1sR25nVXB5WG9Nek1udkVNLXk3Q01faE9IdWxhaUd2cV9USURudklYaU9BNEQ1S3VxRU1ESVRrSmw4U2s3WmVpc3FoU3hTamVxenduSDMtby1xUGFDdXFOZmt3RnJIS1Y3U2I1RWhQQlBsc05iUHI5SW9jdlE?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/choisir-notre-avenir-france-assureurs-lance-sa-plateforme-presidentielle-a-loccasion-de-s-m-a-r-t-2026/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "insuranceindustrytradesembarkonanotherpushforfixourforestsact",
+          "theyearinpredictprevent",
+          "floridacitizensbudgetingfor58lowerreinsurancespendin2027",
+          "reportshowswideprofitabilitygapamongrestorationcompanies"
+        ],
+        "zh": [
+          "智能网联新能源汽车专属商业保险在北京试点上线网通社",
+          "构建ai建设全景图平安健康险发布阿乐系列五大ai应用上观新闻",
+          "平安健康险董事长朱友刚健康险不止于保单与赔付更要平衡医疗风险成本与服务thepapercn",
+          "车车科技首秀服贸会以保险科技陪跑中国车企出海广州日报新花城"
+        ],
+        "fr": [
+          "choisirnotreavenirfranceassureurslancesaplateformeprésidentielleàloccasiondesmart2026"
+        ]
+      }
+    },
+    {
       "date": "2026-12-07",
       "ids_by_language": {
         "en": [
