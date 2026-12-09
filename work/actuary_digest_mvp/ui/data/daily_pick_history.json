@@ -1,6 +1,47 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "ids_by_language": {
+        "en": [
+          "https://www.businessinsurance.com/bridge-strike-puts-christmas-pies-on-the-road/",
+          "https://www.artemis.bm/news/insurers-urged-to-use-soft-market-to-future-proof-against-scs-volatility-demexs-coleman/?utm_source=rss&utm_medium=rss&utm_campaign=insurers-urged-to-use-soft-market-to-future-proof-against-scs-volatility-demexs-coleman",
+          "https://www.artemis.bm/news/liberty-mutual-secures-upsized-350m-mystic-re-cat-bond-at-below-guidance-pricing/?utm_source=rss&utm_medium=rss&utm_campaign=liberty-mutual-secures-upsized-350m-mystic-re-cat-bond-at-below-guidance-pricing",
+          "https://www.businessinsurance.com/property-cyber-insurance-rates-to-fall-further-in-2027-alera/"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xRzJ2SnNiWlhzRWp5dXNheEtiTjQ2eXplN2dja05INlJUZXJOMUhWZHFScFBqQWpnTURuOG9LTi1YaGZ1ZXRITVdoVDY3YWVaV3RwMF9PcTh5WGUta2NjeEJ0OVZkREJOZnhyNzBWSDE0T2xaUzM2czRwVDlIUEE?oc=5",
+          "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tck5jemVVcFZlUEtKS1pYTlhNOTVZWjhQdHNTNlUteE1SeUl4ZTduMGRsa3lVdmthWlJNZE1mclNzR3JNQmVvQ2Z3UndpTDNHU0JWd3o0WG9pVVdEWTdiRll2SnBaYmdmemd4eTRMRQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xdnhvcE9XeGcxU2tfQ1kyLUU3bno0RkRlVlZlR3VVSGdsZGYzYkoxeDlFMFI2elMwQmpuNHhKTGdwM2VINF8yYlQtNnZVWU5pdDJhelhvX0F0U1dDNnc?oc=5",
+          "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdDljTW9iWVozRjYwQXJYeTBiQ1ZxNXFIZXZDTlRBd3d1SThXYlluMmFENWVKZHIwVE1oamtWaXFMZDd0LUxBYk1Leng1LTJDMlZ5OVBtRDFQNjhMZEV1c3dxLU1GbFlrNDd1TXZVZHA?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/communique-presse-assurance-vie-chiffres-octobre2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/assurance-vie-cotisations-septembre2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/le-conseil-constitutionnel-abroge-la-mesure-de-gel-des-tarifs-des-complementaires-sante-en-2026/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "bridgestrikeputschristmaspiesontheroad",
+          "insurersurgedtousesoftmarkettofutureproofagainstscsvolatilitydemexscoleman",
+          "libertymutualsecuresupsized350mmysticrecatbondatbelowguidancepricing",
+          "propertycyberinsuranceratestofallfurtherin2027alera"
+        ],
+        "zh": [
+          "保险活水润三湘护航农业稳增收中华财险湖南分公司深耕特色农险护航乡村振兴新华网",
+          "平安健康险发布阿乐系列五大ai应用证券日报",
+          "2026年车险公司横向评测众安平安人保太平洋数据对比汽车之家",
+          "新商学案例跟着中国汽车出海车车科技怎样开拓车险新市场新浪网"
+        ],
+        "fr": [
+          "avec168milliardsdeurosenoctobre2026lescotisationsdassurancevieenregistrentleurdeuxièmeplushautniveaujamaisatteintpourunmoisdoctobre",
+          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
+          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
+        ]
+      }
+    },
+    {
       "date": "2026-12-08",
       "ids_by_language": {
         "en": [
@@ -1100,34 +1141,6 @@
           "虚假数据牵出新罚单华安财险多地分支机构陷合规泥潭京报网",
           "第五届保险与再保险论坛在上海举办新华网",
           "车车科技张磊新能源车险提质攻坚锚定出海与家庭能源新赛道东方财富"
-        ],
-        "fr": [
-          "jnr2026franceassureursmobiliséefaceauxinondations",
-          "avec115milliardsdeurosdecotisationsenaoût2026lassuranceviedemeureunlevieressentielpourfinancerléconomiefrançaiseeteuropéenne",
-          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
-          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-08",
-      "ids_by_language": {
-        "en": [],
-        "zh": [],
-        "fr": []
-      },
-      "title_keys_by_language": {
-        "en": [
-          "noreliefforthepittlawsuit",
-          "democratsplanningfloodofaibillswhentheytakecontrolofcongress",
-          "embassymakesbertjipmofambassadorcatbondfundasmacgillivraydeparts",
-          "investorssettlewithkpmgoversiliconvalleybankcollapse"
-        ],
-        "zh": [
-          "车车科技张磊新能源车险提质攻坚锚定出海与家庭能源新赛道东方财富",
-          "第五届保险与再保险论坛在上海举办新华网",
-          "保险监管全面系统升级推动行业在风险可控的前提下实现高质量发展20261102163647经济形势报告网",
-          "金融监管总局就保险公司董事监事和高级管理人员任职资格管理办法公开征求意见金融界"
         ],
         "fr": [
           "jnr2026franceassureursmobiliséefaceauxinondations",
