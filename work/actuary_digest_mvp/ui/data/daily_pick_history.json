@@ -1,6 +1,49 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/southcentral/2026/12/10/895393.htm",
+          "https://www.businessinsurance.com/bank-capital-rules-expand-credit-insurance-options/",
+          "https://www.artemis.bm/news/nephila-soft-closes-cat-platform-to-new-investors-for-2027-still-expects-flat-deployable-capital/?utm_source=rss&utm_medium=rss&utm_campaign=nephila-soft-closes-cat-platform-to-new-investors-for-2027-still-expects-flat-deployable-capital",
+          "https://www.artemis.bm/news/attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs/?utm_source=rss&utm_medium=rss&utm_campaign=attachment-discipline-third-party-capital-key-to-protecting-2027-reinsurer-profits-morningstar-dbrs"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UVE1ON1BKMXE1NkhncjM2YmhSRlpSUlB6UlhsZjZOaDRlMHYwYndTbTRCM1NCd3dlR1NYWXFoVzdoNW9QbWxsNHhzRXc?oc=5",
+          "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVm4yajZrS1M0MVQzSE8ySW5Rb2pPUllpVWFLNXRiZDc5TTRGWHV6bm9zdzd2UmFLVDM5bWt6MnNHamJucjM0TlVmZkY2ZV9ORU1DMXY2Y0tkWXVwZjIxa2hLd2x4WWM0eG5uTHNlSTJYZDZCVDFJSFFzc3BZaDIwVGxsamloM1VLUDJzMw?oc=5",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1279786&itemId=915&generaltype=0",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1278255&itemId=915&generaltype=0"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/retour-images-syntheses-rendez-vous-smart-2026/",
+          "https://news.google.com/rss/articles/CBMivgJBVV95cUxPcWJTTHo4Y1pQTGNUYkxOYXNhSS01T3Jua3R3Rzh4bXF2bkRrMzJfWm5nUmNwcGRBUHJrcVhWVDZadEFTd1lOdEs5UzkzYk96RFdLYVBxQlExVkJDS2lVSDhVSE5HQlR0aXg4eV9mbER3a0pyODV6bEZubDI4a0lKMzhYckwyRUdJRnRtalFsdjJZdkhQajZ4REtjWWhfenpyenV0cGwtMG1SSGozSlhEeTdTQnJWZWFiR053QXMtcE1QLUdPT0xsN1c3OUN5UTI1bWZRdHNUdEZ5dnp6WXo1ekhLSHA5NW85Ym5tR3VlN0owajkzdTNZVXBJRy1PR0pZa1p6OTUtZTZBOVM5anRKRTNFb1dRejQyZ3d5Y2xHQUxrRDFGMUJiY1BITjE5TGFGWFBsY2hCWnNDOGlITUE?oc=5",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/cout-violences-urbaines-octobre-2026-200millions/",
+          "https://www.franceassureurs.fr/actualites/formation-professionnelle-innovations-pedagogiques-demoday/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "louisianamansentencedforarsonthatdamagedchurch",
+          "bankcapitalrulesexpandcreditinsuranceoptions",
+          "nephilasoftclosescatplatformtonewinvestorsfor2027stillexpectsflatdeployablecapital",
+          "attachmentdisciplinethirdpartycapitalkeytoprotecting2027reinsurerprofitsmorningstardbrs"
+        ],
+        "zh": [
+          "8家车企372款车型首批纳入国内首个智能网联新能源车专属保险落地车企智驾竞争迎来新变量凤凰网",
+          "一口气推出五款ai应用平安健康险提效21财经",
+          "2026年三季度银行业保险业主要监管指标数据情况",
+          "国家金融监督管理总局就保险公司董事监事和高级管理人员任职资格管理办法征求意见稿公开征求意见"
+        ],
+        "fr": [
+          "smart2026retourenimagessurlatroisièmeéditiondusommet",
+          "nicolasdeniscréditagricoleassurancesilnyapasbesoindefairelegrandsoirdelacapitalisationenfrancelargusdelassurance",
+          "lecoûtdesviolencesurbainesdes17et18octobre2026pourraitatteindreplusde200millionsdeuros",
+          "formationprofessionnellefranceassureursmetàlhonneurlesinnovationspédagogiqueslorsdundemoday"
+        ]
+      }
+    },
+    {
       "date": "2026-12-09",
       "ids_by_language": {
         "en": [
@@ -1113,34 +1156,6 @@
           "富德生命人寿与腾讯签署战略合作协议共建保险ai新生态mzqrbcn",
           "第五届保险与再保险论坛在上海举办新华网",
           "原中国银行保险监督管理委员会城市商业银行监管部一级巡视员李世谦受贿案一审宣判中国新闻网"
-        ],
-        "fr": [
-          "jnr2026franceassureursmobiliséefaceauxinondations",
-          "avec115milliardsdeurosdecotisationsenaoût2026lassuranceviedemeureunlevieressentielpourfinancerléconomiefrançaiseeteuropéenne",
-          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
-          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-09",
-      "ids_by_language": {
-        "en": [],
-        "zh": [],
-        "fr": []
-      },
-      "title_keys_by_language": {
-        "en": [
-          "illinoisroofingcompanytopay700kinraceandsexharassmentsuit",
-          "allstatesaiecosystemtoincludeapersonalagenticassistantforcustomers",
-          "vkbseeksreducedpricingforkingmaxregermanmultiperilcatbondrenewal",
-          "investorssettlewithkpmgoversiliconvalleybankcollapse"
-        ],
-        "zh": [
-          "新能源汽车保险怎么买最省钱2026新规三电入主险一车一价3类人方案faq新浪网",
-          "虚假数据牵出新罚单华安财险多地分支机构陷合规泥潭京报网",
-          "第五届保险与再保险论坛在上海举办新华网",
-          "车车科技张磊新能源车险提质攻坚锚定出海与家庭能源新赛道东方财富"
         ],
         "fr": [
           "jnr2026franceassureursmobiliséefaceauxinondations",

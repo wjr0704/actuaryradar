@@ -1,13 +1,13 @@
 {
   "archives": [
     {
-      "date": "2026-12-09",
-      "title": "2026-12-09",
+      "date": "2026-12-11",
+      "title": "2026-12-11",
       "mode": "rss",
-      "theme": "周三：财险、车险与巨灾风险",
-      "json": "./data/archive/2026-12-09.json",
-      "html": "./reports/2026-12-09.html",
-      "markdown": "./reports/2026-12-09.md"
+      "theme": "周五：IFRS 17、财报与资本管理",
+      "json": "./data/archive/2026-12-11.json",
+      "html": "./reports/2026-12-11.html",
+      "markdown": "./reports/2026-12-11.md"
     }
   ]
 }
