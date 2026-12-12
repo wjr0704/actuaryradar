@@ -1,6 +1,47 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/southcentral/2026/12/11/895568.htm",
+          "https://www.artemis.bm/news/florida-state-board-starts-allocating-to-lloyds-strategy-said-a-new-manager-relationship/?utm_source=rss&utm_medium=rss&utm_campaign=florida-state-board-starts-allocating-to-lloyds-strategy-said-a-new-manager-relationship",
+          "https://www.artemis.bm/news/pelagos-insurance-capital-targets-100m-herbie-re-2027-1-catastrophe-bond/?utm_source=rss&utm_medium=rss&utm_campaign=pelagos-insurance-capital-targets-100m-herbie-re-2027-1-catastrophe-bond",
+          "https://www.insurancejournal.com/news/midwest/2026/12/11/895576.htm"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE53WVZWc1pGdHo0Ni1MOXJiT1MxeWUtUVVIamQxcDN6VnpfX2tTYzZnRkljVXF3TVktdWZ4QWNtUEJIdWROSjhNd2UzRWRDUFJ6WW0zX0xRcmZhUk45YkVqdWRqNWdJUDgtTTVjQk0zTXdQZDZxbzdsQWg1TlVEQUE?oc=5",
+          "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14Mnk1b2JoOFJUSGNndDlOODdlLXhPMlRkSHZWSElFM1BoQ0NGSGlyVkNYV2RVY042LVJtdnhzdmdBblF3ZVVPSg?oc=5",
+          "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CczBURHhUZklFWmFKUE1BQllVZVJJaDRQR2lTTFlCbEJ1WDE5SFg1UDNSY1hENEJ3R09RdWthNU9YaFM1cnNBdVQ5dXZSOEpsM2VZRnRvdVN3Zw?oc=5",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1278246&itemId=915&generaltype=0"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/smart-2026-programme/",
+          "https://www.franceassureurs.fr/actualites/objectif-epargne-nouveau-jeu-pedagogique-banque-de-france/",
+          "https://www.franceassureurs.fr/actualites/collection-fiches-prevention-collectivites-territoriales/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "federalhempbanexpectedtohurttexasmarket",
+          "floridastateboardstartsallocatingtolloydsstrategysaidanewmanagerrelationship",
+          "pelagosinsurancecapitaltargets100mherbiere20271catastrophebond",
+          "ambestrevisesoutlooktopositiveforillinoisindependentmutualfire"
+        ],
+        "zh": [
+          "首批纳入8家车企涵盖l2至l4级车辆本市率先试点智能网联新能源专属车险北京市人民政府门户网站",
+          "从每月几元到默认勾选扣费监管点名8类保险不当销售行为渠道不是免责理由财联社",
+          "8家车企372款车型纳入智驾险以后开智驾出事故谁赔天极网",
+          "金融监管总局交通运输部等七部委联合印发关于加快航运保险高质量发展的指导意见"
+        ],
+        "fr": [
+          "smart2026dansunmondequichangeleschoixdaujourdhuifaçonnerontleséquilibresdedemain",
+          "objectifépargnelenouveaujeudelabanquedefrancepourmieuxcomprendrelépargneetlinvestissement",
+          "lapréventionpourlescollectivitésterritorialesunecollectiondefichesàdécouvrir"
+        ]
+      }
+    },
+    {
       "date": "2026-12-11",
       "ids_by_language": {
         "en": [
@@ -1134,34 +1175,6 @@
           "violencesurbaineslesassureurssemobilisentpouraccompagnerleursassurésetaccélérerlindemnisation",
           "lemploidanslassuranceen2025publicationdesdonnéesclés",
           "lcbftunguidepourconnaîtrelesinformationsjustificatifsetdonnéespersonnellesquevotreprofessionneldelassurancepeutvousdemander"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-10",
-      "ids_by_language": {
-        "en": [],
-        "zh": [],
-        "fr": []
-      },
-      "title_keys_by_language": {
-        "en": [
-          "ilsexpansionbeyondcatmustbedrivenbypricingstructureunderstandingdoristwelvesecuris",
-          "insuredcatastrophelossessurpass100bnin2026nolongerenoughtomovetheneedlebowengallagherre",
-          "munichreteamswithwawanesawwfcanadatolaunchparametricriverfloodsolution",
-          "brokersraiseconcernsoverlondonmarketsfutureclaimscapabilities"
-        ],
-        "zh": [
-          "新能源汽车保险怎么买最省钱2026新规三电入主险一车一价3类人方案faq新浪网",
-          "富德生命人寿与腾讯签署战略合作协议共建保险ai新生态mzqrbcn",
-          "第五届保险与再保险论坛在上海举办新华网",
-          "原中国银行保险监督管理委员会城市商业银行监管部一级巡视员李世谦受贿案一审宣判中国新闻网"
-        ],
-        "fr": [
-          "jnr2026franceassureursmobiliséefaceauxinondations",
-          "avec115milliardsdeurosdecotisationsenaoût2026lassuranceviedemeureunlevieressentielpourfinancerléconomiefrançaiseeteuropéenne",
-          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
-          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
         ]
       }
     }
