@@ -1,6 +1,43 @@
 {
   "editions": [
     {
+      "date": "2026-12-13",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/national/2026/12/13/895622.htm",
+          "https://www.artemis.bm/news/td-insurance-secures-c200m-mmifs-re-2026-2-per-occurrence-catastrophe-bond/?utm_source=rss&utm_medium=rss&utm_campaign=td-insurance-secures-c200m-mmifs-re-2026-2-per-occurrence-catastrophe-bond",
+          "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/?utm_source=rss&utm_medium=rss&utm_campaign=hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1",
+          "https://www.insurancejournal.com/news/midwest/2026/12/11/895573.htm"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yQ09BSUJRdTltLW1GWVNUTDRoOW55dDRDQ1FSS3haN0V4SzdqTVZiZHl0MDFkWWkyNzkxNUFlVHJ1NllmY0h0bXVSMzktYmVJdGVNU0hldktkV1E?oc=5",
+          "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qUUhiM2djTjFhXzI1X2NMLVFXX05RQW4tVGdlZ0F3T1BYaXMtWkZ3QV9vSHdnWExlRTYweUk2NmUtWnNZNVpMQW1ZWE95amlSS1VPNzFic0I4QQ?oc=5",
+          "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14Mnk1b2JoOFJUSGNndDlOODdlLXhPMlRkSHZWSElFM1BoQ0NGSGlyVkNYV2RVY042LVJtdnhzdmdBblF3ZVVPSg?oc=5",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1275881&itemId=915&generaltype=0"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/choisir-notre-avenir-france-assureurs-lance-sa-plateforme-presidentielle-a-loccasion-de-s-m-a-r-t-2026/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "trumpsignsspendingbilltoavoidshutdownextendsfloodinsuranceprogram",
+          "tdinsurancesecuresc200mmmifsre20262peroccurrencecatastrophebond",
+          "hiscoxtargetsitslargestcatbondsponsorshipyetwith425mocelotre20271",
+          "missouriagsuesfertilizergiantsallegingpricefixingscheme"
+        ],
+        "zh": [
+          "北京保险行业协会披露智能网联新能源汽车商业保险条款首批覆盖八家车企372款车型网通社",
+          "构建ai建设全景图平安健康险发布阿乐系列五大ai应用上观新闻",
+          "从每月几元到默认勾选扣费监管点名8类保险不当销售行为渠道不是免责理由财联社",
+          "西藏那曲市巴青县发生70级地震金融监管总局启动保险业三级救灾应急响应"
+        ],
+        "fr": [
+          "choisirnotreavenirfranceassureurslancesaplateformeprésidentielleàloccasiondesmart2026"
+        ]
+      }
+    },
+    {
       "date": "2026-12-12",
       "ids_by_language": {
         "en": [
@@ -1132,49 +1169,6 @@
         "fr": [
           "nouvelépisodedassurémentmargauxassurancescolaireobligatoireoupas",
           "avec188milliardsdeurosdecotisationsenjuillet2026lassuranceviemaintientsoncapauservicedufinancementdeléconomie"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "ids_by_language": {
-        "en": [
-          "https://www.artemis.bm/news/cortina-shows-another-avenue-for-third-party-capital-to-enter-the-reinsurance-market-evercore-isi/?utm_source=rss&utm_medium=rss&utm_campaign=cortina-shows-another-avenue-for-third-party-capital-to-enter-the-reinsurance-market-evercore-isi",
-          "https://www.businessinsurance.com/insured-cat-losses-top-100b-for-10th-straight-year-gallagher-re/",
-          "https://www.artemis.bm/news/cat-bond-market-primed-for-growth-as-perils-sponsors-and-capacity-expands-man-group/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-market-primed-for-growth-as-perils-sponsors-and-capacity-expands-man-group",
-          "https://www.insurancejournal.com/news/southcentral/2026/11/10/892289.htm"
-        ],
-        "zh": [
-          "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NUks5MFQwekJPZXZRVWhZTk9BM0JaTnlJSGN2ME9GeEM1Zm1yXzdzNnVfWUllMEdoV3MzNm9Hb2t2SlBUN2JJazNCcVVUVTBHNXZDTmVpQVVYS2JyTEtjTER3LWhJQQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKdGR6U2pJWXh3SHI4bHV4NFVZUENpRmY5bmRpUlNERVVES01SRS1DZkVHZDlNQVRnQ3BxYzE0ZkxSTm5GWmNRN1Bld3ljZw?oc=5",
-          "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZEFJSUJhWWZVanlWNHA2VFhaTlhpQzRKNFBHMG5LUWJLOWRYcEsxMHJGT1EtQkFhLUhmdEhjSnVOZGRhZDZCdkRHSExNcXJzNncwQVpWNWE4YlZ0SmRCZi1Lb0YtUQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoUnFlZXNmM083clRyQVZZQ2phZWQ4Nmw1cTZyR3ZjQU1GZ0FLY09WblVRbXBmLW9iQlNFa2VQT1FmSmtHdzVPYndTTFM3T3ZLNG85Rkx2TjlacDVaZ0JMR193?oc=5"
-        ],
-        "fr": [
-          "https://www.franceassureurs.fr/actualites/assurement-margaux-le-podcast-pratique-de-france-assureurs/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/violences-urbaines-assureurs-se-mobilisent-pour-accompagner-assures-accelerer-indemnisation/",
-          "https://www.franceassureurs.fr/nos-chiffres-cles/emploi-dans-lassurance/lemploi-dans-lassurance-en-2025-publication-des-donnees-cles/",
-          "https://www.franceassureurs.fr/actualites/guide-professionnel-assurance-blanchiment-capitaux-financement-terrorisme/"
-        ]
-      },
-      "title_keys_by_language": {
-        "en": [
-          "cortinashowsanotheravenueforthirdpartycapitaltoenterthereinsurancemarketevercoreisi",
-          "insuredcatlossestop100bfor10thstraightyeargallagherre",
-          "catbondmarketprimedforgrowthasperilssponsorsandcapacityexpandsmangroup",
-          "ambestrevisesoutlooktostableformembersoftexasfarmbureauinsurancegroup"
-        ],
-        "zh": [
-          "生态协同与数智赋能法巴天星保险以专业深耕新能源车险赛道每日经济新闻",
-          "兴业银行因数据安全科技外包等问题被罚695万元安全内参",
-          "偿付能力充足前三季度财险业承保质量持续改善湖南红网",
-          "中保协推出首版商业保险药品清单医保局商业健康险创新药纳入9种财新"
-        ],
-        "fr": [
-          "assurémentmargauxlepodcastpratiquedefranceassureurs",
-          "violencesurbaineslesassureurssemobilisentpouraccompagnerleursassurésetaccélérerlindemnisation",
-          "lemploidanslassuranceen2025publicationdesdonnéesclés",
-          "lcbftunguidepourconnaîtrelesinformationsjustificatifsetdonnéespersonnellesquevotreprofessionneldelassurancepeutvousdemander"
         ]
       }
     }

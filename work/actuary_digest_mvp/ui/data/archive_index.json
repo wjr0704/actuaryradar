@@ -1,13 +1,13 @@
 {
   "archives": [
     {
-      "date": "2026-12-12",
-      "title": "2026-12-12",
+      "date": "2026-12-13",
+      "title": "2026-12-13",
       "mode": "rss",
-      "theme": "周六：保险科技与跨行业联动",
-      "json": "./data/archive/2026-12-12.json",
-      "html": "./reports/2026-12-12.html",
-      "markdown": "./reports/2026-12-12.md"
+      "theme": "周日：研究报告、战略复盘与下周计划",
+      "json": "./data/archive/2026-12-13.json",
+      "html": "./reports/2026-12-13.html",
+      "markdown": "./reports/2026-12-13.md"
     }
   ]
 }
