@@ -1,13 +1,13 @@
 {
   "archives": [
     {
-      "date": "2026-12-13",
-      "title": "2026-12-13",
+      "date": "2026-12-15",
+      "title": "2026-12-15",
       "mode": "rss",
-      "theme": "周日：研究报告、战略复盘与下周计划",
-      "json": "./data/archive/2026-12-13.json",
-      "html": "./reports/2026-12-13.html",
-      "markdown": "./reports/2026-12-13.md"
+      "theme": "周二：健康险与医疗趋势",
+      "json": "./data/archive/2026-12-15.json",
+      "html": "./reports/2026-12-15.html",
+      "markdown": "./reports/2026-12-15.md"
     }
   ]
 }
