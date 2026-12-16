@@ -1,6 +1,49 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "ids_by_language": {
+        "en": [
+          "https://www.businessinsurance.com/isc-names-former-gallagher-executive-as-cfo/",
+          "https://www.artemis.bm/news/144a-property-catastrophe-bond-issuance-hits-24bn-in-2026-breaking-annual-record/?utm_source=rss&utm_medium=rss&utm_campaign=144a-property-catastrophe-bond-issuance-hits-24bn-in-2026-breaking-annual-record",
+          "https://news.google.com/rss/articles/CBMifkFVX3lxTE51SWRqZHhFQk0tMm8zRC1TUGlQQmEzUkpzSG1ONjdDN2IxWDROeDZiOVpiU3lfT19qYzUtS2RkTTVKVmF6MU1YQ09IOElpTFJGSEhrc2JBMnBwQTlwM2o4Q1hyNmxmSURoZERsdHRCYUZKYXZmazBEX1pVMW9xUQ?oc=5",
+          "https://www.insurancejournal.com/news/southcentral/2026/12/15/895971.htm"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhOE44bUlSQ2FEQ1RQTDNPOERZYllnOC05bk50Z2tMNjNTODdTOE4waEhYQXgweUV2ZkJMMHRmNUlCb1RlcEV3NXJtWlZWcWhZVC1KdUM1TUhvREtBQ0xHV2pn?oc=5",
+          "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWd01RRFYtdlNRVERjaVE2UlRnekh5UnF2SG9FbHBadFpzaUZOWkZIUmdyTWxXUUtPMzNvWWhQNUZ4dTVmak54Yw?oc=5",
+          "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlNURDSjdkejdZOVZmTlJYX1pZWTR2Y3Fxb3lIblowY09iNjUwLUFiandsSlFQbzZ1XzZTX1lBazBYV29semlUeg?oc=5",
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HODZOcDZ3dVVoaHRVRmpBWllXR1V6VEVPY1A4MXRZOHpScWh5YXZtT3pPbFg3N19GZ3RfdlA4ZXU1TlE4aktvU21hM1hmcjVaUXBQRDdyT1pnWDQwaDlUdFV3?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/retour-images-syntheses-rendez-vous-smart-2026/",
+          "https://www.franceassureurs.fr/actualites/choisir-notre-avenir-propositions-assureurs-preparer-retraite/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/cout-violences-urbaines-octobre-2026-200millions/",
+          "https://www.franceassureurs.fr/actualites/formation-professionnelle-innovations-pedagogiques-demoday/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "iscnamesformergallagherexecutiveascfo",
+          "144apropertycatastrophebondissuancehits24bnin2026breakingannualrecord",
+          "prastrengthenscapitalrequirementsforukfundedreinsurancefrom2027beinsure",
+          "federaljuryindictsmcclennymoseleyinallegedhurricaneidafraudscheme"
+        ],
+        "zh": [
+          "多空辩论更新中国太保产险风控与商业健康险增速2430利润承压分歧未解证券之星",
+          "中国太保sh601601股票股价股价行情讨论资讯财报数据报告雪球",
+          "互联网健康险首破千亿行业预计2029年互联网保险保费有望达12万亿车险互联网化等是三大关注方向财联社",
+          "中金2027年寿险新业务增长向好竞争格局继续向头部集中券商最新研判证券之星"
+        ],
+        "fr": [
+          "smart2026retourenimagessurlatroisièmeéditiondusommet",
+          "choisirnotreavenirlespropositionsdesassureurspourmieuxpréparersaretraite",
+          "lecoûtdesviolencesurbainesdes17et18octobre2026pourraitatteindreplusde200millionsdeuros",
+          "formationprofessionnellefranceassureursmetàlhonneurlesinnovationspédagogiqueslorsdundemoday"
+        ]
+      }
+    },
+    {
       "date": "2026-12-15",
       "ids_by_language": {
         "en": [
@@ -1141,37 +1184,6 @@
           "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
           "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
         ]
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "ids_by_language": {
-        "en": [
-          "https://www.businessinsurance.com/washington-university-names-enterprise-risk-management-leader/",
-          "https://www.artemis.bm/news/cortina-just-a-soft-market-trend-or-clearing-the-floor-for-reinsurances-next-act/?utm_source=rss&utm_medium=rss&utm_campaign=cortina-just-a-soft-market-trend-or-clearing-the-floor-for-reinsurances-next-act",
-          "https://www.artemis.bm/news/cat-bond-market-breadth-expands-issuance-concentrates-in-1-to-3-el-range-euler-ils-partners/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-market-breadth-expands-issuance-concentrates-in-1-to-3-el-range-euler-ils-partners",
-          "https://www.insurancejournal.com/news/national/2026/11/13/892529.htm"
-        ],
-        "zh": [
-          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTl3R2F1cVlnU2I5T29TaHRvV3FwenNoVjVIY2hsU3NRUHprSExrRW4tS1hqS292T09PamItdU45LUczdFVpWENzVXdOTGJBZTJzeFB4d2dnQ0N3aHpUcE9BYjBzS1FFYm8xVk9JT3RkOFJWWXN4SkN1UjJmeUEyd3Q2bktZMmNK?oc=5",
-          "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemlCWm9TVlZpWEFnTjJZNGZ0cVpfTWNzaWdLVFJZWV9ta2RqZ2lvYldUYkMtamk5NkhITkh2NFJfWHVhVmRZaUtramUxTFZIOG83V3JUUmo1bXNCX3A0OEZyaDhRQk1Ed252Zlo5SktmTDNJcmdvV1FtYXNRVU9mdXhLWnBKSFU3Mk5PU2xBcw?oc=5",
-          "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40eVRXeDNsM3Uwckh0VnlZUlVmM09DWEVZTlJ1SDRZcFBzSVd6T3hTc09nelpUY3NfVEdUQTZJRXNVV29iZWlseXVaa1lJN0hNNWtpaFc4aDV1dnVCSEtSTW53?oc=5"
-        ],
-        "fr": []
-      },
-      "title_keys_by_language": {
-        "en": [
-          "washingtonuniversitynamesenterpriseriskmanagementleader",
-          "cortinajustasoftmarkettrendorclearingthefloorforreinsurancesnextact",
-          "catbondmarketbreadthexpandsissuanceconcentratesin1to3elrangeeulerilspartners",
-          "viewpointthecyberinsuranceindustrysaiblindspot"
-        ],
-        "zh": [
-          "国际保险业监管及业界代表在港探讨ai时代保险风险监管sohu",
-          "同一监管框架下寿险公司与财险公司的偿付能力为何相差巨大21财经",
-          "提升财务数据真实性财险公司迎费用分摊新规财新"
-        ],
-        "fr": []
       }
     }
   ]
