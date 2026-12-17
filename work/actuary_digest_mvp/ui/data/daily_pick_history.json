@@ -1,6 +1,47 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/national/2026/12/17/896263.htm",
+          "https://www.claimsjournal.com/news/national/2026/12/17/341887.htm",
+          "https://www.artemis.bm/news/farmers-secures-525m-of-reinsurance-making-topanga-re-2026-1-its-largest-cat-bond-yet/?utm_source=rss&utm_medium=rss&utm_campaign=farmers-secures-525m-of-reinsurance-making-topanga-re-2026-1-its-largest-cat-bond-yet",
+          "https://www.insurancejournal.com/news/international/2026/12/17/896242.htm"
+        ],
+        "zh": [
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1278255&itemId=915&generaltype=0",
+          "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmRVdHZjYzlJQk5qdzdNNTdSYkFJOEpkRHhSdERpTjEtSnlVbzdKV1ZuUGlHQ3pKblVpbGYwcDM3NFlHdnU5VW1DNDdGRTB1U3BLY1BhMTdlNFRQWmZaTDJfeGdESjZ2NGtzODFXa3F6d0lCY2w3RXdLY1lFWVpIRUo3cnVtRDFwWFJZaw?oc=5",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1278246&itemId=915&generaltype=0",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE53WVZWc1pGdHo0Ni1MOXJiT1MxeWUtUVVIamQxcDN6VnpfX2tTYzZnRkljVXF3TVktdWZ4QWNtUEJIdWROSjhNd2UzRWRDUFJ6WW0zX0xRcmZhUk45YkVqdWRqNWdJUDgtTTVjQk0zTXdQZDZxbzdsQWg1TlVEQUE?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/chiffres-cles-2025-assurance-finance-durable/",
+          "https://www.franceassureurs.fr/actualites/objectif-epargne-nouveau-jeu-pedagogique-banque-de-france/",
+          "https://www.franceassureurs.fr/actualites/collection-fiches-prevention-collectivites-territoriales/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "nvidiasceosagaplacesaspotlightonworkplaceromancehazards",
+          "insuredcatastrophelossestofallbelow100billionin2026",
+          "farmerssecures525mofreinsurancemakingtopangare20261itslargestcatbondyet",
+          "cyberattackstopmarketrisksin2027deutschebanksurvey"
+        ],
+        "zh": [
+          "国家金融监督管理总局就保险公司董事监事和高级管理人员任职资格管理办法征求意见稿公开征求意见",
+          "平安健康险发布阿乐系列ai应用大模型重塑保险作业流21财经",
+          "金融监管总局交通运输部等七部委联合印发关于加快航运保险高质量发展的指导意见",
+          "首批纳入8家车企涵盖l2至l4级车辆本市率先试点智能网联新能源专属车险北京市人民政府门户网站"
+        ],
+        "fr": [
+          "franceassureurspubliela10ᵉéditiondeschiffresclésdelassuranceetdelafinancedurable",
+          "objectifépargnelenouveaujeudelabanquedefrancepourmieuxcomprendrelépargneetlinvestissement",
+          "lapréventionpourlescollectivitésterritorialesunecollectiondefichesàdécouvrir"
+        ]
+      }
+    },
+    {
       "date": "2026-12-16",
       "ids_by_language": {
         "en": [
@@ -1142,47 +1183,6 @@
           "violencesurbaineslesassureurssemobilisentpouraccompagnerleursassurésetaccélérerlindemnisation",
           "lemploidanslassuranceen2025publicationdesdonnéesclés",
           "lcbftunguidepourconnaîtrelesinformationsjustificatifsetdonnéespersonnellesquevotreprofessionneldelassurancepeutvousdemander"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-14",
-      "ids_by_language": {
-        "en": [
-          "https://www.businessinsurance.com/microsoft-outages-financial-toll-may-fall-short-of-disruption/",
-          "https://www.businessinsurance.com/nurses-long-covid-claim-fails-over-lack-of-medical-evidence/",
-          "https://www.artemis.bm/news/vig-re-secures-debut-e60m-charles-bridge-re-catastrophe-bond-priced-at-low-end/?utm_source=rss&utm_medium=rss&utm_campaign=vig-re-secures-debut-e60m-charles-bridge-re-catastrophe-bond-priced-at-low-end",
-          "https://www.artemis.bm/news/ils-seeks-growth-beyond-property-cat-as-investors-explore-new-opportunities-pwc-insurance-summit/?utm_source=rss&utm_medium=rss&utm_campaign=ils-seeks-growth-beyond-property-cat-as-investors-explore-new-opportunities-pwc-insurance-summit"
-        ],
-        "zh": [
-          "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wVC05cUh6aEx4U2Mxb0tFZVdCREJ6TDdpMGFaS1lwWWxnR01KVV81VmhSUU9VRGFNa1NRWHpOM0RhbDlZd3hOZnNFM04tMW9TM2t3?oc=5",
-          "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtMWotcmxLeUV6ZUEtNThPckxiZGdnT0JSaEpCb3BZWFFyeWtNaHBlcWJzMEQzaEJPSnFfQUNpQ1NRakZxb1hZRjdB?oc=5",
-          "https://news.google.com/rss/articles/CBMickFVX3lxTE9uUllTdGY5TzdldW4wMHptUEZRUEk3R294dk5aaUNzb2xmNEt2U0xxS3N5a0tlOE14WkpseENWZy1jaHNCMUJ6UDEwTXZia0ExTUltbHc3MVZ2OU0tbE1JU1dxdlpiSWxiRGxsZ2dOQ2d3UQ?oc=5"
-        ],
-        "fr": [
-          "https://www.franceassureurs.fr/actualites/journee-nationale-resilience2026-france-assureurs-mobilisee-face-inondations/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/assurance-vie-cotisations-aout-2026/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/assurance-vie-cotisations-septembre2026/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/le-conseil-constitutionnel-abroge-la-mesure-de-gel-des-tarifs-des-complementaires-sante-en-2026/"
-        ]
-      },
-      "title_keys_by_language": {
-        "en": [
-          "microsoftoutagesfinancialtollmayfallshortofdisruption",
-          "nurseslongcovidclaimfailsoverlackofmedicalevidence",
-          "vigresecuresdebut60mcharlesbridgerecatastrophebondpricedatlowend",
-          "ilsseeksgrowthbeyondpropertycatasinvestorsexplorenewopportunitiespwcinsurancesummit"
-        ],
-        "zh": [
-          "曾经备受赞誉的车企保险车主老后悔了都转投传统保险公司了sohu",
-          "江西与昭通两地遭罚太平财险今年累计13度收监管处罚凤凰网",
-          "原中国银行保险监督管理委员会城市商业银行监管部一级巡视员李世谦受贿案一审宣判京报网"
-        ],
-        "fr": [
-          "jnr2026franceassureursmobiliséefaceauxinondations",
-          "avec115milliardsdeurosdecotisationsenaoût2026lassuranceviedemeureunlevieressentielpourfinancerléconomiefrançaiseeteuropéenne",
-          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
-          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
         ]
       }
     }
