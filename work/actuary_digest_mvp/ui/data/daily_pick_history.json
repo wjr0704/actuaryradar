@@ -1,6 +1,45 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "ids_by_language": {
+        "en": [
+          "https://www.businessinsurance.com/gallagher-acquires-california-wholesale-broker/",
+          "https://www.insurancejournal.com/news/international/2026/12/18/896451.htm",
+          "https://www.artemis.bm/news/assured-guaranty-gets-330m-reinsurance-from-debut-munitor-re-financial-guarantee-ils/?utm_source=rss&utm_medium=rss&utm_campaign=assured-guaranty-gets-330m-reinsurance-from-debut-munitor-re-financial-guarantee-ils",
+          "https://www.insurancejournal.com/news/midwest/2026/12/18/896458.htm"
+        ],
+        "zh": [
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283341&itemId=915&generaltype=0",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283339&itemId=915&generaltype=0",
+          "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSUGhhaWQxcndNcTRVX1p5QXZudzZmaUVVMjAxMDR2cHc0eGJqMHp2elh3b0FlMEpLVjJYUHZKaHo5SV9oc0ZWSzItLXEwUk5mU0JrZ2F4MA?oc=5",
+          "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd25HREFJemtTREd5ZFBmLXBVTWJncWFaOE1UNmdyUC1rUzhkSy1XQWtZWEFZWDNqaS0tai00Sks3QTd2Zi16MUFSMVdzb0V5ek9hRVF4MkhHczdMWkY0UVNRMXdKaHNKS2ZsdzZmU09wNnJiR3paQlZkRThndXdYbXdB?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/choisir-notre-avenir-france-assureurs-lance-sa-plateforme-presidentielle-a-loccasion-de-s-m-a-r-t-2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/choisir-notre-avenir-france-assureurs-lance-sa-plateforme-presidentielle-a-loccasion-de-s-m-a-r-t-2026-2/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "gallagheracquirescaliforniawholesalebroker",
+          "ukwargameofrogueaishowsmodelhittingbankshospitals",
+          "assuredguarantygets330mreinsurancefromdebutmunitorrefinancialguaranteeils",
+          "ambestdowngradescreditratingsofcatholicorderofforesters"
+        ],
+        "zh": [
+          "国家金融监督管理总局有关司局负责人就银行保险机构金融消费投诉处理管理办法答记者问",
+          "国家金融监督管理总局修订发布银行保险机构金融消费投诉处理管理办法",
+          "金融监管总局新规发布事关银行保险消费投诉大河财立方",
+          "中国人寿寿险天津市分公司创新模式推动个人养老金服务提质扩面天津日报"
+        ],
+        "fr": [
+          "choisirnotreavenirfranceassureurslancesaplateformeprésidentielleàloccasiondesmart2026",
+          "choisirnotreavenirfranceassureursprésenteauxcandidatsàlaprésidentiellequatrepropositionssurlesystèmedesanté"
+        ]
+      }
+    },
+    {
       "date": "2026-12-17",
       "ids_by_language": {
         "en": [
@@ -1144,45 +1183,6 @@
         "fr": [
           "nouvelépisodedassurémentmargauxassurancescolaireobligatoireoupas",
           "avec188milliardsdeurosdecotisationsenjuillet2026lassuranceviemaintientsoncapauservicedufinancementdeléconomie"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "ids_by_language": {
-        "en": [
-          "https://www.businessinsurance.com/gard-covers-tanker-in-new-orleans-collision/",
-          "https://www.artemis.bm/news/california-earthquake-authority-lowers-pricing-again-for-still-900m-ursa-re-2026-1-cat-bond/?utm_source=rss&utm_medium=rss&utm_campaign=california-earthquake-authority-lowers-pricing-again-for-still-900m-ursa-re-2026-1-cat-bond",
-          "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMWVhV0dZVnFqSG90ZTFfY190WXM0T015cGw3bmV0VWtISkkzY1ZQMHVTN2NiX182WkpQb1E3dm1yNDlqV2QwWkk0VllTd3AydFhXSnpVSjdwWUlUMnJkb2p2T1EyZmtuLW5SQTlZbS1ZTTZ0S3dJT0tncW1uQndUNzFwR3RYZElrR05nYWdUc29BNnpTWGhxZTc2VzVZeDlmZTY5eWlfVkFEbWFfZ2hRY2ZLbHBFWWhtbW1IdlZR?oc=5",
-          "https://www.insurancejournal.com/news/southcentral/2026/11/13/892594.htm"
-        ],
-        "zh": [
-          "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoUnFlZXNmM083clRyQVZZQ2phZWQ4Nmw1cTZyR3ZjQU1GZ0FLY09WblVRbXBmLW9iQlNFa2VQT1FmSmtHdzVPYndTTFM3T3ZLNG85Rkx2TjlacDVaZ0JMR193?oc=5",
-          "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZEFJSUJhWWZVanlWNHA2VFhaTlhpQzRKNFBHMG5LUWJLOWRYcEsxMHJGT1EtQkFhLUhmdEhjSnVOZGRhZDZCdkRHSExNcXJzNncwQVpWNWE4YlZ0SmRCZi1Lb0YtUQ?oc=5"
-        ],
-        "fr": [
-          "https://www.franceassureurs.fr/actualites/assurement-margaux-le-podcast-pratique-de-france-assureurs/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/violences-urbaines-assureurs-se-mobilisent-pour-accompagner-assures-accelerer-indemnisation/",
-          "https://www.franceassureurs.fr/nos-chiffres-cles/emploi-dans-lassurance/lemploi-dans-lassurance-en-2025-publication-des-donnees-cles/",
-          "https://www.franceassureurs.fr/actualites/guide-professionnel-assurance-blanchiment-capitaux-financement-terrorisme/"
-        ]
-      },
-      "title_keys_by_language": {
-        "en": [
-          "gardcoverstankerinneworleanscollision",
-          "californiaearthquakeauthoritylowerspricingagainforstill900mursare20261catbond",
-          "globalpcreinsurersheadintoh226withstrongcapitalbutsofterpricingmorningstardbrsreinsurancenews",
-          "texasnextagvowstremendousscrutinyofteslaspacexdeal"
-        ],
-        "zh": [
-          "中保协推出首版商业保险药品清单医保局商业健康险创新药纳入9种财新",
-          "偿付能力充足前三季度财险业承保质量持续改善湖南红网"
-        ],
-        "fr": [
-          "assurémentmargauxlepodcastpratiquedefranceassureurs",
-          "violencesurbaineslesassureurssemobilisentpouraccompagnerleursassurésetaccélérerlindemnisation",
-          "lemploidanslassuranceen2025publicationdesdonnéesclés",
-          "lcbftunguidepourconnaîtrelesinformationsjustificatifsetdonnéespersonnellesquevotreprofessionneldelassurancepeutvousdemander"
         ]
       }
     }
