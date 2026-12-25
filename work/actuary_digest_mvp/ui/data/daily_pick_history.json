@@ -1,6 +1,45 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "ids_by_language": {
+        "en": [
+          "https://www.artemis.bm/news/northern-re-to-enter-2027-with-1-2bn-of-in-force-premium-targets-wider-capital-base-anthony-mckelvy/?utm_source=rss&utm_medium=rss&utm_campaign=northern-re-to-enter-2027-with-1-2bn-of-in-force-premium-targets-wider-capital-base-anthony-mckelvy",
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFdtNmYxUm9zTEN2bEkzQmxUanhyazNod09SWF9RZlRXeVRReDMzWEY5ek41Q3hsWjNsREYzVzluaUc0bWZxSWkxZXpJZUowMmczaWJOOHRLTzR4SHpsZk9aUlBiVjcwaVZiQXNMZHl2cHZPTnd3dnF1eHdkUXZHTENEazgxODRXaWg4YUVYeGRlSnBiM1hTQnU0cXZtcG5ndUVJbUhBR3U4TDhPZTdMQXItNA?oc=5",
+          "https://www.artemis.bm/news/marsh-securities-sees-positive-momentum-across-all-ils-segments-ahead-of-2027-anger/?utm_source=rss&utm_medium=rss&utm_campaign=marsh-securities-sees-positive-momentum-across-all-ils-segments-ahead-of-2027-anger",
+          "https://www.businessinsurance.com/qbe-hires-former-beazley-exec-for-regional-property-role/"
+        ],
+        "zh": [
+          "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRHFJSmc0MzV4T0RFM1haZmxWUzE5SkUtVmVteUMtVHdzT0VtSjNJOHg4Q2VEV2U0Qnl3WFFLbDVTYmpReUdxZWN3dEIta3c5cERvVXd3UXNYTk0?oc=5",
+          "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuTzQtYVU0M2duUzBibkxDRmpVeGlkQnVVdFpRUHltaWR2alF4WEJoc1dsRVA1TF85eWprU2g1b090RTFINkFqTjlyOWR1NGRYa1ZqQXBHUTRKRWVDenR2YQ?oc=5",
+          "https://news.google.com/rss/articles/CBMickFVX3lxTE9nUmxZWFRZWV9JelMwNGo2TVJ6X0hBMjNTbmxRRkNxcXJNYS00alpMWmFkZ0FlZlRGbGc5Y0hlRmR5TmUtUVk0emZzTzVVYk5xa2hKQjZsQjJzbVFoZHQyVjZ6aHZRRkFmS1gzbmMtYTlGUQ?oc=5"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/chiffres-cles-2025-assurance-finance-durable/",
+          "https://www.franceassureurs.fr/actualites/objectif-epargne-nouveau-jeu-pedagogique-banque-de-france/",
+          "https://www.franceassureurs.fr/actualites/collection-fiches-prevention-collectivites-territoriales/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "northernretoenter2027with12bnofinforcepremiumtargetswidercapitalbaseanthonymckelvy",
+          "howinterconnectedriskandaiarereshapingtheinsurancecroagendaey",
+          "marshsecuritiesseespositivemomentumacrossallilssegmentsaheadof2027anger",
+          "qbehiresformerbeazleyexecforregionalpropertyrole"
+        ],
+        "zh": [
+          "视频保险公司下场车企兜底就不香了吗问界智驾险汽车之家",
+          "中国互联网保险发展报告2025建议重点关注互联网健康险车险互联网化和人工智能应用三大发展趋势东方财富",
+          "2025年新能源车险保费约1900亿元占比首次突破20上海有色金属网"
+        ],
+        "fr": [
+          "franceassureurspubliela10ᵉéditiondeschiffresclésdelassuranceetdelafinancedurable",
+          "objectifépargnelenouveaujeudelabanquedefrancepourmieuxcomprendrelépargneetlinvestissement",
+          "lapréventionpourlescollectivitésterritorialesunecollectiondefichesàdécouvrir"
+        ]
+      }
+    },
+    {
       "date": "2026-12-24",
       "ids_by_language": {
         "en": [
@@ -1158,47 +1197,6 @@
           "lecoûtdesviolencesurbainesdes17et18octobre2026pourraitatteindreplusde200millionsdeuros",
           "violencesurbaineslesassureurssemobilisentpouraccompagnerleursassurésetaccélérerlindemnisation",
           "lemploidanslassuranceen2025publicationdesdonnéesclés"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "ids_by_language": {
-        "en": [
-          "https://www.businessinsurance.com/?p=836265",
-          "https://www.businessinsurance.com/?p=836249",
-          "https://www.artemis.bm/news/safepoint-raises-nature-coast-re-2026-4-cat-bond-target-again-to-225m/?utm_source=rss&utm_medium=rss&utm_campaign=safepoint-raises-nature-coast-re-2026-4-cat-bond-target-again-to-225m",
-          "https://www.insurancethoughtleadership.com/agent-broker/why-new-producers-stall-they-start"
-        ],
-        "zh": [
-          "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWkM5T09ZS1l4cVh5UzlRUm4wTTVya0tIMEhDX3NuY0lSSVIwVWI4bEZUbGdBdUtCaXJSdmVtRWQ0MjRzS0FoZGhoVFE0RXpVRmduRjRfMFhPVzVTMkJveVNUbjdlU1c5c2lnLWJ2bEtqNWZYdGdWSmdRcmFtT2RocXNrYzBaQkdzMVEwQlBoSQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04dk44ZlowcjRIYWhDVW81RjdFTFhGMHF4NDlIZXV2blVJakoyX1FlM0RYUzJNcjU3b194aDdwY0EzcEladXpIQ0s1cVIxT0poTGVGLXpWSms?oc=5",
-          "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQTXdUTjJreVNPZ0RiQWgxRlpsaVdrTjBRZG8taUpocWtOd2tqQl9IQ2RnN0xfdjhDcTgyaGFSS1pkWlgxdmxNSjF5dlV3REtCSDZkbFZDTm5uQmtDeHRLeXFfNkNfaVFBcUFENWR3eGZ3ZTV5X0JQag?oc=5"
-        ],
-        "fr": [
-          "https://www.franceassureurs.fr/actualites/journee-nationale-resilience2026-france-assureurs-mobilisee-face-inondations/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/assurance-vie-cotisations-aout-2026/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/assurance-vie-cotisations-septembre2026/",
-          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/le-conseil-constitutionnel-abroge-la-mesure-de-gel-des-tarifs-des-complementaires-sante-en-2026/"
-        ]
-      },
-      "title_keys_by_language": {
-        "en": [
-          "viewpointtimetogetcreative",
-          "whenaigoesroguewhoisliable",
-          "safepointraisesnaturecoastre20264catbondtargetagainto225m",
-          "whynewproducersstallbeforetheystart"
-        ],
-        "zh": [
-          "智能网联新能源车险示范条款过审21财经",
-          "保险研究主编黄志强应邀来保险学院交流对外经济贸易大学新闻网",
-          "智能网联新能源车险示范条款过审三端影响或重新校准新浪财经金融信息服务商"
-        ],
-        "fr": [
-          "jnr2026franceassureursmobiliséefaceauxinondations",
-          "avec115milliardsdeurosdecotisationsenaoût2026lassuranceviedemeureunlevieressentielpourfinancerléconomiefrançaiseeteuropéenne",
-          "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
-          "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
         ]
       }
     }
