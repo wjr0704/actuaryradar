@@ -1,6 +1,47 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "ids_by_language": {
+        "en": [
+          "https://www.insurancejournal.com/news/midwest/2026/12/28/897209.htm",
+          "https://www.claimsjournal.com/news/national/2026/12/28/341999.htm",
+          "https://www.artemis.bm/news/best-of-artemis-week-ending-december-27th-2026/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-artemis-week-ending-december-27th-2026",
+          "https://www.businessinsurance.com/uniqa-strikes-785m-deal-for-majority-stake-in-nonlife-insurer/"
+        ],
+        "zh": [
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283339&itemId=915&generaltype=0",
+          "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xdnhvcE9XeGcxU2tfQ1kyLUU3bno0RkRlVlZlR3VVSGdsZGYzYkoxeDlFMFI2elMwQmpuNHhKTGdwM2VINF8yYlQtNnZVWU5pdDJhelhvX0F0U1dDNnc?oc=5",
+          "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVTdzb05GSDEwQlJFWU9fWUthTGV5LWxFenJScFZ1RDJtblE1c0pFRUt2ZWpqREw1Q1Q0U2RxYmRrTUxzRWtiNkxweVgzdUJsWlk0Zk1ZemJBNFV3c3U4MUdweE1YNjkxdHlpMloxNUp2bGJ4NkN6RVlKQjBCOVh3dXRYRDhDMm05X055THlCMU16LUR6OWNvbWRR?oc=5",
+          "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1279786&itemId=915&generaltype=0"
+        ],
+        "fr": [
+          "https://www.franceassureurs.fr/actualites/retour-images-syntheses-rendez-vous-smart-2026/",
+          "https://www.franceassureurs.fr/espace-presse/les-communiques-de-presse/cout-violences-urbaines-octobre-2026-200millions/",
+          "https://www.franceassureurs.fr/actualites/choisir-notre-avenir-propositions-assureurs-preparer-retraite/"
+        ]
+      },
+      "title_keys_by_language": {
+        "en": [
+          "inszoneacquiresmichigansdomitrovichinsurance",
+          "devonorderedtopay50millioninpermianwastewaterdispute",
+          "bestofartemisweekendingdecember27th2026",
+          "uniqastrikes785mdealformajoritystakeinnonlifeinsurer"
+        ],
+        "zh": [
+          "国家金融监督管理总局修订发布银行保险机构金融消费投诉处理管理办法",
+          "2026年车险公司横向评测众安平安人保太平洋数据对比汽车之家",
+          "中再寿险成功举办保险与精算四十人论坛2026年年会分会新华网客户端",
+          "2026年三季度银行业保险业主要监管指标数据情况"
+        ],
+        "fr": [
+          "smart2026retourenimagessurlatroisièmeéditiondusommet",
+          "lecoûtdesviolencesurbainesdes17et18octobre2026pourraitatteindreplusde200millionsdeuros",
+          "choisirnotreavenirlespropositionsdesassureurspourmieuxpréparersaretraite"
+        ]
+      }
+    },
+    {
       "date": "2026-12-27",
       "ids_by_language": {
         "en": [
@@ -1157,39 +1198,6 @@
           "avec154milliardsdeurosdecotisationsenseptembre2026lesfrançaisréaffirmentleurconfiancedanslasoliditédumodèledelassurancevie",
           "leconseilconstitutionnelabrogelamesuredegeldestarifsdescomplémentairessantéen2026"
         ]
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "ids_by_language": {
-        "en": [
-          "https://www.insurancejournal.com/news/southeast/2026/11/25/893780.htm",
-          "https://www.claimsjournal.com/news/national/2026/11/25/341527.htm",
-          "https://www.artemis.bm/news/reinsurance-renewals-running-later-than-usual-focus-remains-largely-on-price-althoff-hannover-re/?utm_source=rss&utm_medium=rss&utm_campaign=reinsurance-renewals-running-later-than-usual-focus-remains-largely-on-price-althoff-hannover-re",
-          "https://www.commercialriskonline.com/businesses-underestimate-cyber-risk-from-impersonation-attacks-qbe/"
-        ],
-        "zh": [
-          "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS24tRkE2MkY0eU9KNzRLR0xoT2E0d3VTWXN0cWpTZ2t2bU9Tb3JRazRVRkVtUGlGYzJZRmZpbzFNVnlGVDFRY2hEZDlFemNMSkpkWlU5SDZYbjZaNkR6SnJtN2VXTFU5ZFc3akZQZ2V1WnJPU3NqNEdRX3Q4SEtvd0Nlb01mSHRiUGlXSHZSQQ?oc=5",
-          "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xdnhvcE9XeGcxU2tfQ1kyLUU3bno0RkRlVlZlR3VVSGdsZGYzYkoxeDlFMFI2elMwQmpuNHhKTGdwM2VINF8yYlQtNnZVWU5pdDJhelhvX0F0U1dDNnc?oc=5",
-          "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1d3JmdjV2SEEwajg3NHFmaDVJR2dFTVRYOTNqNHNyV2NNUk5IaWlTZzZUc2RBd3NuOU5MdVJDSXgzMUxSN2FGTTZxNWNhY01RVWpF?oc=5",
-          "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HVXJzMDhKMXdKbTVrVC1qTEp3dnlZTUNQYnBpTjkwVDRwT0JqbXQ0N19IRjE4VFdPU2FBcjZsQXpLQi00S2NWczU2OXVITVlfTUtGLV9n?oc=5"
-        ],
-        "fr": []
-      },
-      "title_keys_by_language": {
-        "en": [
-          "withoutcitizenspoliciesfloridianslikelydroppedfloodcoverageattheworsttime",
-          "whatdoaidamageestimatesbringtotheclaimstable",
-          "reinsurancerenewalsrunninglaterthanusualfocusremainslargelyonpricealthoffhannoverre",
-          "businessesunderestimatecyberriskfromimpersonationattacksqbe"
-        ],
-        "zh": [
-          "平安产险王锷财险核心竞争力更在于风险减量的投入与实践21财经",
-          "2026年车险公司横向评测众安平安人保太平洋数据对比汽车之家",
-          "事关养老金工伤和失业保障社保基金监管条例公开征求意见华尔街见闻",
-          "平安产险联合复旦大学发布商业健康险创新实践与发展白皮书提出商业健康险发展实现新路径jiemiancom"
-        ],
-        "fr": []
       }
     }
   ]
